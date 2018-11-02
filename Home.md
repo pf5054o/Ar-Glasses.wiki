@@ -5,7 +5,11 @@ The aim of our project is to advertise and promote a pair of Augmented Reality (
 Our group consists of:
 
 Ejay
+***
 Freyner
+***
 Jack Ling
+***
 Pavel Dichev
+***
 Pedro Simplicio  
