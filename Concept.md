@@ -5,3 +5,4 @@ The VR environment will allow us to fully demonstrate the UI used by the glasses
 The products demographic will be for a wide variety of users, such as people on the move (like business people and parents), those who work with 3D models (such as modellers and architects), and students (who could learn through various e-learning applications).
 
 ![AR Glasses Concept Design](https://i.imgur.com/JeN5e9t.png)
+> Created by Jack Ling
