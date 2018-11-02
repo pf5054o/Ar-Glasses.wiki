@@ -1,4 +1,4 @@
-A List of Requirements necessary to the production of the Digital Artefact
+# **A List of Requirements necessary to the production of the Digital Artefact**
 
 1.	The user will be able to easily identify each UI component and understand their basic function. M	
 ***
@@ -26,7 +26,7 @@ A List of Requirements necessary to the production of the Digital Artefact
 ***
 13.	The product needs to be VR headset compatible (Oculus, HTC-Vive)	M
 
-Specifications for each Requirement
+# **Specifications for each Requirement**
 
 1. The UI boxes will have Icons based off known symbols. Music will be symbolised by a musical note, Navigation will be a map icon, Image capture will be a camera, the 3D model will be a 3D cube with 3D clearly labelled on it.
 ***
