@@ -2,5 +2,7 @@ Below is an example of how the individual features of the glasses will be demons
 
 ![Ray Cast Prototype example. No Ray Cast hit](https://i.imgur.com/2qxSe1O.png)
 > Created by Jack Ling
+***
+
 ![Ray Cast Prototype example. Ray Cast Hit](https://i.imgur.com/WssJPhn.png)
 > Created by Jack Ling
