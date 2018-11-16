@@ -4,9 +4,9 @@ The aim of our project is to advertise and promote a pair of Augmented Reality (
 
 Our group consists of:
 
-Ejay
+Ejay Harewood
 ***
-Freyner
+Freyner Castrillino
 ***
 Jack Ling
 ***
