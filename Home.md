@@ -6,7 +6,7 @@ Our group consists of:
 
 Ejay Harewood
 ***
-Freyner Castrillino
+Freyner Castrillon
 ***
 Jack Ling
 ***
