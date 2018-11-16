@@ -1,3 +1,5 @@
+![SWOT Analysis](https://imgur.com/a/nmXIfmT)
+***
 # Strengths
 * •	Low cost (In the current market for AR glasses, all of them are far expensive for the general market.)* 
 * •	Accessibility (Currently the AR glasses in the market are coming not only with the device but with the glasses as well, which limits the users that can use them. Approximately 75% of the adult population use some type of vision correction, which means that AR glasses are targeted to only 25% of the population. Our project is just an adaptable device which can snap to any type of frame and reflect on already existing glasses with lenses.	
