@@ -8,6 +8,8 @@ Below is an example of how the individual features of the glasses will be demons
 > Created by Jack Ling
 ***
 
+Below is an example of the use of text to better identify UI elements. Eventually this will be replaced with intuitive icons such as a map for navigation and a 3D cube design for 3D modelling.
+
 ![Use of text to Identify UI elements](https://imgur.com/ggkZUrr.png)
 > Created by Jack Ling
 ***
