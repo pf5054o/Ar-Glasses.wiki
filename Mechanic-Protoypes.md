@@ -13,7 +13,7 @@ Below is an example of the use of text to better identify UI elements. Eventuall
 ![Use of text to Identify UI elements](https://imgur.com/ggkZUrr.png)
 > Created by Jack Ling
 ***
-
+Below is an example of the use of a hover feature on the UI to change the objects material and provide a clear indication to the user of the object they can interact with.
 ![Example 1 of UI Hover Feature](https://imgur.com/Y6e0q06.png)
 > Created by Jack Ling
 ***
