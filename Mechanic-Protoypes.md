@@ -11,6 +11,6 @@ Below is an example of how the individual features of the glasses will be demons
 ![Use of text to Identify UI elements](https://imgur.com/ggkZUrr.png)
 > Created by Jack Ling
 ***
-The image below shows how the navigation system will potentially look like. After the user chooses where they want to go, and letting the system know a path like this will appear on the AR Glasses.
+The image below shows how the navigation system will potentially look like. After the user chooses where they want to go and letting the system know, a path like this will appear on the AR Glasses.
 ![Navigation Path](https://i.imgur.com/pOkRIZy.png)
 >Created by Pedro Simplicio 
