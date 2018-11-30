@@ -1,4 +1,4 @@
-![SWOT Analysis](https://i.imgur.com/Km60TX2.png)
+![SWOT Analysis Short](https://imgur.com/vppzbns.png)![SWOT Analysis](https://i.imgur.com/Km60TX2.png)
 ***
 # Strengths
 * 	Low cost (In the current market for AR glasses, all of them are far expensive for the general market.) 
