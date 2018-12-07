@@ -1,5 +1,4 @@
-![SWOT Analysis Short](https://imgur.com/vppzbns.png)![SWOT Analysis]
-(https://i.imgur.com/Km60TX2.png)
+![SWOT Analysis Short](https://imgur.com/vppzbns.png)![SWOT Analysis](https://i.imgur.com/Km60TX2.png)
 >Created by Pavel Dichev and Jack Ling
 ***
 # Strengths
