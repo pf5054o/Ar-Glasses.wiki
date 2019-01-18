@@ -2,7 +2,7 @@
 ## Dates: 18/01/19 - 25/01/19
 ## Scrum Master: Pedro Simplicio
 ## Tasks set for Sprint: 
-### * 1) Environment
+###  1) Environment
 * a)	Models
 * i)	3 Rooms
 * (1)	Show Room
@@ -22,7 +22,7 @@
 * (1)	Show Room
 * (2)	Navigation
 * (3)	3D Model Room
-### Character Controller (FPS controller(for prototyping) and SteamVR)
+### Character Controller (FPS controller(for prototyping) and SteamVR)> Pedro Simplicio
  
 
 ## Sprint Review:
