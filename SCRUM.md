@@ -1,7 +1,8 @@
 # Sprint: 1
 ## Dates: 18/01/19 - 25/01/19
 ## Scrum Master: Pedro Simplicio
-## Tasks set for Sprint: * 1)	Environment
+## Tasks set for Sprint: 
+* 1)	Environment
 * a)	Models
 * i)	3 Rooms
 * (1)	Show Room
