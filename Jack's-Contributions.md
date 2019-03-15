@@ -30,6 +30,8 @@ A script was created triggering a series of lights, first highlighting the title
 ![Lighting Script](https://i.imgur.com/aRldvfD.png)
 ![InitialLighting](https://i.imgur.com/yW3MdE7.png)
 ![Secondary Lighting](https://i.imgur.com/BLqJmyR.png)
+A small script was necessary for triggering an animation of the glasses being equipped once the player was in their proximity and pressed the appropriate button.
+![GlassesAnimTrigger](https://i.imgur.com/evuaBDv.jpg)
 A Script was also created to allow the UI Icons to be interacted with when looked upon, then with a subsequent button press, triggering animations of the correlating door opening, giving the user access to the next demonstration area.
 ![UI Button Interact Script](https://i.imgur.com/ytHGtSU.png)
 ![UI Buttons](https://i.imgur.com/tMdG5JY.png)
