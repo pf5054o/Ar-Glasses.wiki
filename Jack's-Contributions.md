@@ -14,6 +14,9 @@ To add a more polished look to the Navigation markers in the scene a material wa
 A sphere collider was also added to the scene to trigger the activation of an ambient city noise from an audio source.
 ![City Sound Trigger Script](https://i.imgur.com/xgnRLH8.png)
 The overall lighting of the scene had to be lowered to allow the showroom to appear dark, before the spotlights are triggered, therefore additional lighting was added to all scenes to allow for better clarity.
+
+***
+
 # Showroom
 ## Models
 The following model was created for a "Showroom" Space leading the user to the glasses and highlighting particular features.
@@ -32,6 +35,9 @@ A Script was also created to allow the UI Icons to be interacted with when looke
 ![UI Buttons](https://i.imgur.com/tMdG5JY.png)
 It was also necessary to make modifications to the current music player sprint to allow VR compatibility. As the OnClick.AddListener function would not work with VR inputs, the buttons were replaced with 3D objects with additional scripts applied.
 ![AddingVRFunctionalityToAudioManagerScript](https://i.imgur.com/ukv9xZu.jpg)
+
+***
+
 # Office Scene
 ## Modelling
 The exterior walls of the office were modelled, with two monitors added for animations as well as aditional lighting, to ensure all assets could be clearly scene
