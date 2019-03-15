@@ -27,4 +27,7 @@ A script was created triggering a series of lights, first highlighting the title
 ![Lighting Script](https://i.imgur.com/aRldvfD.png)
 ![InitialLighting](https://i.imgur.com/yW3MdE7.png)
 ![Secondary Lighting](https://i.imgur.com/BLqJmyR.png)
+A Script was also created to allow the UI Icons to be interacted with when looked upon, then with a subsequent button press, triggering animations of the correlating door opening.
+![UI Button Interact Script](https://i.imgur.com/ytHGtSU.png)
+![UI Buttons](https://i.imgur.com/tMdG5JY.png)
 
