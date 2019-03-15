@@ -16,3 +16,7 @@ Script for enabling the menu at key press/button down and the script that makes 
 
 Script that allows the player to rotate and scale a 3D object with the mouse controls:
 ![3D Modelling script](https://i.imgur.com/lYtYj0M.png)
+
+Scripts that set some gameobjects active on trigger events (such as navigation system and minimap enabled as the player enters a trigger zone):
+![Navigation System enabled](https://i.imgur.com/8vm2VYB.png)
+![Minimap enabled](https://i.imgur.com/Ywg6pdj.png)
