@@ -34,24 +34,24 @@
 ## Scrum Master: Jack Ling
 ## Tasks set for Sprint:
 
-1)	Environment
-a)	Models
-i)	3 Rooms
-(1)	Show Room – JACK LING
-(a)	Additional finishing touches
-(2)	Navigation – JACK LING
-(a)	Additional finishing touches
-(3)	Office
-(a)	Block Layout
+* 1)	Environment
+* a)	Models
+* i)	3 Rooms
+* (1)	Show Room – JACK LING
+* (a)	Additional finishing touches
+* (2)	Navigation – JACK LING
+* (a)	Additional finishing touches
+* (3)	Office
+* (a)	Block Layout
 
 
-b)	Textures - EJAY
-i)	3 Rooms
-(1)	Show Room
-(2)	Navigation
-2)	Create Short Animations for the ShowRoom – FREYNER
-3)	Tweak 3D model manipulation Script - PEDRO
-4)	Compile models and scripts into one unity scene
+* b)	Textures - EJAY
+* i)	3 Rooms
+* (1)	Show Room
+* (2)	Navigation
+* 2)	Create Short Animations for the ShowRoom – FREYNER
+* 3)	Tweak 3D model manipulation Script - PEDRO
+* 4)	Compile models and scripts into one unity scene
 
 ## Sprint Review
 
