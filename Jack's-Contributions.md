@@ -47,4 +47,5 @@ The exterior walls of the office were modelled, with two monitors added for anim
 ## Scripting
 A small script was added to trigger the playing of an animation on the two monitors within the office scene once the player entered the trigger area within the office.
 ![Office Animation Trigger Script](https://i.imgur.com/EmkNK96.jpg)
-
+# Testing
+The conducted White box testing can be found under the white box testing page
