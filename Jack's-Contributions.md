@@ -13,4 +13,18 @@ To add a more polished look to the Navigation markers in the scene a material wa
 ![Nav Marker Short](https://i.imgur.com/DP9QZ3Q.png)
 A sphere collider was also added to the scene to trigger the activation of an ambient city noise from an audio source.
 ![City Sound Trigger Script](https://i.imgur.com/xgnRLH8.png)
+The overall lighting of the scene had to be lowered to allow the showroom to appear dark, before the spotlights are triggered, therefore additional lighting was added to all scenes to allow for better clarity.
+# Showroom
+## Models
+The following model was created for a "Showroom" Space leading the user to the glasses and highlighting particular features.
+![Showroom Model](https://i.imgur.com/0z4kBkB.png)
+a Monitor was modelled to provide a space to house a plane showing an animation of the glasses feature.
+![Anim Monitor Model](https://i.imgur.com/zRs1Gnl.png)
+## Scripting
+To trigger the monitor a script was made to set the monitor active when the glasses were hit by a raycast from the users camera.
+![Monitor Trigger Script](https://i.imgur.com/YyjS1KF.png)
+A script was created triggering a series of lights, first highlighting the title "b-AR The Future of Productivity" then guiding the user directly to the glasses.
+![Lighting Script](https://i.imgur.com/aRldvfD.png)
+![InitialLighting](https://i.imgur.com/yW3MdE7.png)
+![Secondary Lighting](https://i.imgur.com/BLqJmyR.png)
 
