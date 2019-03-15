@@ -26,7 +26,8 @@
  
 
 ## Sprint Review:
-
+Unity scene created with colaboration mode enabled, basic character and movement scripts (PEDRO).
+3D Objects made in 3DS Max created and added to the scene (JACK)
 ***
 
 # Sprint: 2
