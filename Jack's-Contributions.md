@@ -32,4 +32,11 @@ A Script was also created to allow the UI Icons to be interacted with when looke
 ![UI Buttons](https://i.imgur.com/tMdG5JY.png)
 It was also necessary to make modifications to the current music player sprint to allow VR compatibility. As the OnClick.AddListener function would not work with VR inputs, the buttons were replaced with 3D objects with additional scripts applied.
 ![AddingVRFunctionalityToAudioManagerScript](https://i.imgur.com/ukv9xZu.jpg)
+# Office Scene
+## Modelling
+The exterior walls of the office were modelled, with two monitors added for animations as well as aditional lighting, to ensure all assets could be clearly scene
+![OfficeWithLighting](https://i.imgur.com/eLeOWhL.png)
+## Scripting
+A small script was added to trigger the playing of an animation on the two monitors within the office scene once the player entered the trigger area within the office.
+![Office Animation Trigger Script](https://i.imgur.com/EmkNK96.jpg)
 
